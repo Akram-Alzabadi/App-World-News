@@ -19,8 +19,6 @@
 - Flutter
 - Dart 3.9.2
 - GetX
-- Introduction Screen
-- Smart Onboarding
 - Dots Indicator
 - Flutter Lints
 - Cupertino Icons
