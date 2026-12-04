@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:news_app_2/core/thems/colors.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -38,7 +39,15 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   void initState() {
-    Future.delayed(Duration(seconds: 3), () => Get.offNamed("/homeScreen"));
-    super.initState();
+    Future.delayed(Duration(seconds: 3), () async {
+      final SharedPreferences prefs = await SharedPreferences.getInstance();
+      bool isSeen = prefs.getBool('isSeen') ?? false;
+      if(isSeen){
+        Get.to("/homeScreen");
+      } else {
+        Get.offNamed("/onBoardingView");
+      }
+    });
+        super.initState();
   }
 }

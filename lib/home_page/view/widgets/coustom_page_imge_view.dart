@@ -15,7 +15,6 @@ class CoustomPageImgeView extends StatelessWidget {
             padding: EdgeInsets.only(left: 0, right: 5, top: 0, bottom: 0),
             child: CustomShowImag(imgUrl: "assets/images/imag5.png"),
           ),
-
           Padding(
             padding: EdgeInsets.only(left: 0, right: 5, top: 0, bottom: 0),
             child: CustomShowImag(imgUrl: "assets/images/imag4.png"),

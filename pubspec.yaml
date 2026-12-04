@@ -36,8 +36,9 @@ dependencies:
   cupertino_icons: ^1.0.8
   get: ^4.7.3
   introduction_screen: ^4.0.0
-  smart_onboarding: ^0.0.3
+  smart_onboarding: ^0.0.3 
   dots_indicator: ^4.0.1
+  shared_preferences: ^2.5.5
 
 dev_dependencies:
   flutter_test:
